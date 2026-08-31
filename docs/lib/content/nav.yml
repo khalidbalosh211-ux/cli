@@ -17,6 +17,7 @@
     description: Approve install scripts for specific dependencies
   - title: npm audit
     url: /commands/npm-audit
+    
     description: Run a security audit
   - title: npm bugs
     url: /commands/npm-bugs
